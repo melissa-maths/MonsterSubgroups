@@ -753,7 +753,7 @@ A5_dict = {
     "T": (MM("M<y_1a4h*x_9aah*d_6h*p_183850438*l_2*p_2787840*l_2*p_22811953*t_1*l_1*p_1499520*l_2*p_32977413*l_2*t_2*l_1*p_1499520*l_2*p_1866474*l_2*t_2*l_2*p_2830080*l_2*p_11177514*t_1*l_2*p_1900800*l_2*p_18279*t_2*l_2*p_2787840*l_2*p_507110*t_2*l_2*p_2386560*l_2*p_42757857>"), MM("M<y_501h*x_0b20h*d_5a0h*p_55017756*l_1*p_466560*l_1*p_32993856*t_2*l_1*p_2999040*l_1*p_1480810*l_1*t_1*l_1*p_44837760*t_1*l_2*p_2956800*l_1*p_96035088*t_2*l_2*p_2956800*l_1*p_53352355>"))
 }
 
-# The following elements, commented out, are used to obtain
+# The following elements are used to obtain
 # the type AAA and BAA, respectively, from Dietrich, Lee, and Popiel's.
 # The type BCB and B are used unmodified, while the type T is not used at all.
 conjugator_AAA = MM("M<y_1abh*x_0dd0h*d_5d8h*p_15333704*l_2*p_1457280*l_1*p_33395058*t_2*l_2*p_2597760*l_1*p_10780224*t_1*l_2*p_1985280*l_1*p_10781120*t_2*l_2*p_2386560*l_2*p_43195600*t_2*l_1*p_1457280*l_2*p_180898>")
@@ -2579,6 +2579,7 @@ x7b = MM("M<y_5d3h*x_0a6dh*d_8d4h*p_111142481*l_1*p_2999040*l_1*p_43234193>")
 y7b = MM("M<y_4a9h*x_1744h*d_0c88h*p_124439088*l_2*p_2597760*l_1*p_10860102*t_1*l_2*p_2386560*l_2*p_10772578*t_1*l_2*p_2956800*l_1*p_53817946*t_1*l_2*p_1858560*l_2*p_21333360*t_2*l_2*p_2830080*l_2*p_85837074*l_2*p_11151360*t_1*l_1*p_1457280*l_2*p_12549552*l_2>")
 x4 = MM("M<y_406h*x_1bfeh*d_4d7h*p_44119992*l_2*p_2597760*l_1*p_33391058*l_2*t_1*l_1*p_2640000*l_1*p_12994999*l_1*t_1*l_2*p_2344320*l_2*p_1465428*l_1*t_1*l_1*p_2999040*l_1*p_5762*t_1*l_2*p_1985280*l_1*p_85413713*t_1*l_2*p_1943040*l_2*p_21367881*t_2*l_1*p_2027520*l_1*p_54866*t_1*l_1*p_1457280*l_2*p_76963>")
 x14 = MM("M<y_599h*x_237h*d_0e76h*p_139011497*l_2*p_2956800*l_1*p_1912825*l_1*t_1*l_2*p_2787840*l_2*p_33397891*l_1*t_1*l_2*p_1393920*l_1*p_22416*l_2*p_2475840*t_2*l_2*p_2956800*l_1*p_10702214*t_2*l_1*p_2640000*l_1*p_661025*l_2*t_1*l_1*p_1457280*l_2*p_96458467*l_2*p_464640>")
+L_N = (x7b, y7b, x4, x14)
 
 """
 Note $x_{7b}$ is as in [Theorem 2.19](#norm7B).
@@ -4355,7 +4356,7 @@ g2_AAA == gAAA**3 # True
 g3_AAA == hAAA**10 # True
 
 """
-Now define elements $x_3, x_{10} \in \langle g_{2AAA}, g_{3AAA} \rangle$
+Now define elements $x_3, x_{10} \in \langle g_{AAA}, g_{AAA} \rangle$
 which commute with $\langle g_{2AAA}, g_{3AAA} \rangle$.
 """
 
@@ -5199,7 +5200,7 @@ x4 = MM("M<y_4a9h*x_898h*d_1ach*p_74531712*l_2*p_1900800*l_2*p_12614870*l_2*t_2*
 L_N = (g2_AAA, x11, x4)
 
 """
-Note that $g_{2AAA}$ and $x_{11}$ are is [Theorem 6.6](#normL11).  
+Note that $g_{2AAA}$ and $x_{11}$ are as in [Theorem 6.6](#normL11).  
 This maximal subgroup is the normaliser of two commuting subgroups
 with structure $\psl{2}{11}$ that contain AAA-type $\alt{5}$s.
 It was shown above that $U = \langle g_{2AAA}, x_{11} \rangle$ is
@@ -5249,7 +5250,7 @@ Generators are
 j2 = MM("M<y_538h*x_170fh*d_0a21h*p_129570785*l_1*p_1499520*l_2*p_12610123*t_2*l_1*p_2640000*l_1*p_1867433*l_1*t_2*l_2*p_1900800*l_2*p_2798997*l_2*t_2*l_1*p_1499520*l_2*p_127989729*t_2*l_2*p_2830080*l_2*p_21352704*t_2*l_2*p_1985280*l_1*p_127995457*t_1*l_2*p_2597760*l_1*p_64002648*t_1*l_2*p_1943040*l_2*p_96485380>")
 a12 = MM("M<y_578h*x_309h*d_1f8h*p_113794596*l_1*p_2027520*l_1*p_10863009*t_1*l_1*p_2999040*l_1*p_1871269*l_2*t_1*l_1*p_1457280*l_2*p_12556433*l_1*t_1*l_1*p_2999040*l_1*p_6743*t_1*l_1*p_1499520*l_1*p_127990661*t_1*l_1*p_1858560*l_1*p_21408*l_2*p_240000*t_2*l_1*p_4797120*l_1*t_2*l_2*p_2830080*l_2*p_106700769>")
 g2_G, g3_G = A5_dict["BCB"]
-L_N = (j2, a12, g2_G)
+L_N = (j2, a12, g3_G)
 
 """
 Note that $g_{3G}$ is one of the generators for the type BCB $\alt{5}$

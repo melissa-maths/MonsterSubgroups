@@ -1,6 +1,6 @@
 # Explicit Construction of the Maximal Subgroups of the Monster
 
-This notebook complements the paper of the same name by Heiko Dietrich,
+This code complements the paper of the same name by Heiko Dietrich,
 Melissa Lee, Anthony Pisani, and Tomasz Popiel. It contains
 the computational components of the proofs, including generators
 for the 45 (out of 46) maximal subgroups of $\MM$ constructed,
@@ -18,4 +18,7 @@ by appropriate references in the textual annotations, with recurring variables
 defined in each subsection where they appear.
 
 Sample GAP code for verifying some of the claims made in the paper
-is included in the file [`extras.g`](extras.g).
+is included in the file [`extras.g`](extras.g). Alternative generating
+sets for certain maximal subgroups, which may be preferred
+in some applications, are provided as a supplementary notebook
+[`subgroups_alt.ipynb`](subgroups.ipynb).

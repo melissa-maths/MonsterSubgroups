@@ -3,7 +3,7 @@
 This code complements the paper of the same name by Heiko Dietrich,
 Melissa Lee, Anthony Pisani, and Tomasz Popiel. It contains
 the computational components of the proofs, including generators
-for the 45 (out of 46) maximal subgroups of $\MM$ constructed,
+for the 45 (out of 46) maximal subgroups of the Monster constructed,
 along with extensive annotations. Computations are performed using
 the [`mmgroup`](https://github.com/Martin-Seysen/mmgroup) package, for which
 a brief guide is provided in the notebook [`subgroups.ipynb`](subgroups.ipynb).

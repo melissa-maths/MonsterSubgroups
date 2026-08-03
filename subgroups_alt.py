@@ -214,6 +214,24 @@ Theorems and lemmas are numbered in accordance with the paper.
   </td></tr>
  </tbody><thead><th colspan="3">
 
+    Projective Linear Groups
+
+ </th></thead><tbody>
+    <tr><td>
+
+     Corollary 2 of ["Finding 59:29 in the Monster"](https://arxiv.org/abs/2607.28900) (Dietrich, Lee, Pisani, and Rizzoli)
+
+    </td><td>
+
+     $\psl{2}{59}$
+
+    </td><td>
+
+     More efficient proof of non-existence using $59{:}29$
+
+    </td></tr>
+ </tbody><thead><th colspan="3">
+
   Non-Local Subgroups
 
  </th></thead><tbody>

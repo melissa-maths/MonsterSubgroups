@@ -333,13 +333,17 @@ Theorems and lemmas are numbered in accordance with the paper.
 
   </td><td>
   </td></tr>
-  <tr><td>-</td><td>
+  <tr><td>
+
+   Theorem 1 of ["Finding 59:29 in the Monster"](https://arxiv.org/abs/2607.28900) (Dietrich, Lee, Pisani, and Rizzoli)
+
+  </td><td>
 
    $59{:}29$
 
   </td><td>
 
-   No instance currently known
+   Discovered post-publication; generators included in `GetGeneratorsOfSubgroupInM.py`.
 
   </td></tr>
  </tbody><thead><th colspan="3">
